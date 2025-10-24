@@ -1,0 +1,319 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+header{
+    background-color:white;
+    display: flex;
+    align-items: center;
+    position: fixed;
+   
+}
+.logo img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 10px;
+    margin-top: 10px;
+      border: 3px solid black;
+}
+.name{
+    color: black;
+    margin-left: 10px;
+  
+}
+nav{
+    margin-left: 550px;
+  
+}
+nav a{
+    text-decoration: none;
+
+    padding-left: 10px;
+    color: black;
+    font-size: 1rem;
+
+}
+.dives{
+    height: 350px;
+    background: url("/download\ \(7\).jpg");
+    padding-top: 90px;
+    display: flex;
+    
+}
+.b1{
+    width: 600px;
+    height: 300px;
+    border-radius: 10px;
+    background-color:white;
+    margin-left: 10px;
+     text-align: center;
+    
+}
+ .b1.heading{
+    display: flex;
+     text-align: center;
+    
+   
+
+}
+#za{
+    color: #00FF66;
+}
+#t{
+    padding-top: 10px;
+    color: red;
+}
+.bu{
+    margin-top: 50px;
+    
+}
+.mail{
+    text-decoration: none;
+    color:red;
+    background-color: #00FF66;
+   border: 20px solid #00FF66;
+   border-radius: 8px;
+    
+
+}
+.image{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    margin-left: 140px;
+    margin-top: 30px;
+}
+.abmain{
+    height: 500px;
+    background-color: white;
+    background: url("/images.jpg");
+     display: flex;
+   align-items: center;
+   justify-content: center;
+   
+}
+.about{
+    margin-top: 30px;
+}
+.ab{
+    text-align: center;
+    color: #00FF66;
+}
+#l{
+    color: white;
+}
+.content{
+    background-color: white;
+    margin-top: 30px;
+  color: black;
+   height: 300px;
+   width: 600px;
+   margin-left: 10px;
+   border-radius: 10px;
+  
+}
+.butt{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    
+}
+.butt button{
+    margin-left: 30px;
+    color: black;
+    height: 50px;
+    width: 80px;
+    border-radius: 7px;
+    background-color: #00FF66;
+    border: 2px solid #00FF66;
+
+}
+#m{
+    margin-left: 300px;
+    margin-bottom: 300px;
+}
+.projects{
+
+}
+.photoes{
+    height: 700px;
+    background-color: white;
+
+    
+    
+}
+.head{
+    text-align: center;
+    color: red;
+    
+}
+.image1{
+    height: 300px;
+    width: 250px;
+    background-color:white;
+    color: black;
+    margin-left: 60px;
+    border-radius: 5px;
+    margin-top: 20px;
+    text-align: center;
+
+    
+}
+.image2  {
+     height: 300px;
+    width: 250px;
+    background-color:white;
+    color: black;
+    margin-left:60px;
+    border-radius: 5px;
+    margin-top: 20px;
+    
+    text-align: center;
+}
+.imag{
+    display: flex;
+
+}
+.image3{
+     height: 300px;
+    width: 250px;
+    background-color:white;
+    color: black;
+    margin-left: 60px;
+    border-radius: 5px;
+    margin-top: 20px;
+    text-align: center;
+
+}
+.pro{
+    height: 300px;
+    width: 200px;
+    
+}
+.pro .hea{
+
+    
+    color:red;
+}
+#pr{
+    text-align: center;
+    margin-left: 440px;
+    margin-top: 20px;
+    color: red;
+}
+nav a:hover{
+    color: #00FF66;
+    
+}
+.pr1{
+    height: 400px;
+    width: 300px;
+    background-color:white;
+    margin-top: 30px;
+    margin-left: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 3px solid #00FF66;
+
+}
+#p{
+    text-align: center;
+    color: #00FF66;
+}
+.write{
+   
+    text-align: center;
+}
+#below{
+    margin-top: 10px;
+    color: red;
+}
+.b{
+ 
+   text-align: start;
+    margin-top: 30px;
+}
+.b button{
+    
+    height: 50px;
+    width: 80px;
+
+}
+.n{
+    height: 100px;
+    margin-top: 50PX;
+    color: white;
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10PX;
+
+}
+.D{
+    height: 400PX;
+    background-color:white;
+    margin-top: 150px;
+    display: flex;
+    margin-left: 130px;
+}
+.services{
+    height:400px;
+    width: 300px;
+    background-color:white;
+    margin-left: 30px;
+    margin-top: 20px;
+
+    
+
+}
+.services h1{
+    text-align: center;
+    color: red;
+}
+.ex{
+    margin-top:50px;
+    text-align: center;
+}
+.ex button{
+    height: 100px;
+    width: 300px;
+    border: 2px solid #00FF66;
+    background-color: #00FF66;
+    border-radius: 15px;
+     font-size: 1.5rem;
+     color: red;
+
+}
+.ex button:hover{
+    border: 2px solid red;
+   
+
+}
+#c{
+    color: red;
+}
+.c{
+    margin-left: 50px;
+}
+.e{
+    margin-top: 150px;
+    
+}
+.e button{
+    height: 100px;
+    border: 2px solid #00FF66;
+    background-color: #00FF66;
+    width: 110px;
+    gap: 20px;
+    border-radius: 10px;
+    margin-left: 30px;
+    color: red;
+
+}
+.e:hover{
+    border: 2px solid red;
+}
